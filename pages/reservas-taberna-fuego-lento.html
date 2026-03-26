@@ -1,0 +1,282 @@
+<!-- Imported from Google Stitch project 9808210285550088283 / screen 7105ac72e5e9440584acbf224f1f6965 -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Reservas - Taberna Fuego Lento · Taberna Fuego Lento</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-container": "#ddac72",
+              "outline": "#a08e7a",
+              "on-primary-fixed": "#2a1700",
+              "background": "#131313",
+              "surface": "#131313",
+              "error-container": "#93000a",
+              "surface-container": "#201f1f",
+              "on-tertiary-container": "#004966",
+              "on-background": "#e5e2e1",
+              "on-error-container": "#ffdad6",
+              "surface-bright": "#3a3939",
+              "secondary-container": "#62400f",
+              "on-secondary-fixed-variant": "#62400f",
+              "surface-container-low": "#1c1b1b",
+              "on-tertiary-fixed": "#001e2d",
+              "primary-fixed-dim": "#ffb95f",
+              "on-tertiary": "#00344a",
+              "secondary-fixed": "#ffddb8",
+              "tertiary-container": "#1abdff",
+              "inverse-primary": "#855300",
+              "tertiary-fixed-dim": "#7fd0ff",
+              "surface-variant": "#353534",
+              "surface-dim": "#131313",
+              "surface-container-highest": "#353534",
+              "on-primary-container": "#613b00",
+              "primary-container": "#f59e0b",
+              "surface-container-high": "#2a2a2a",
+              "surface-tint": "#ffb95f",
+              "on-error": "#690005",
+              "on-surface-variant": "#d8c3ad",
+              "primary": "#ffc174",
+              "inverse-surface": "#e5e2e1",
+              "tertiary-fixed": "#c5e7ff",
+              "on-secondary": "#472a00",
+              "inverse-on-surface": "#313030",
+              "secondary": "#f0bd82",
+              "error": "#ffb4ab",
+              "surface-container-lowest": "#0e0e0e",
+              "on-primary": "#472a00",
+              "on-tertiary-fixed-variant": "#004c6a",
+              "primary-fixed": "#ffddb8",
+              "outline-variant": "#534434",
+              "on-primary-fixed-variant": "#653e00",
+              "on-secondary-fixed": "#2a1700",
+              "on-surface": "#e5e2e1",
+              "tertiary": "#8fd5ff",
+              "secondary-fixed-dim": "#f0bd82"
+            },
+            fontFamily: {
+              "headline": ["Playfair Display"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-xl shadow-[0_40px_40px_-15px_rgba(245,158,11,0.04)]">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-on-surface cursor-pointer hover:scale-95 duration-500 ease-in-out">menu</span>
+</div>
+<h1 class="font-headline tracking-tight text-2xl font-serif italic text-amber-500">Taberna Fuego Lento</h1>
+<div class="flex items-center">
+<button class="text-amber-500 font-bold hover:text-amber-200 transition-colors duration-400 text-sm tracking-widest">RESERVE</button>
+</div>
+</div>
+</header>
+<main class="pt-28 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Hero Section / Title -->
+<section class="mb-12 text-center md:text-left">
+<span class="label-md uppercase tracking-[0.2rem] text-primary/80 font-medium text-xs">Table Reservation</span>
+<h2 class="text-4xl md:text-6xl font-headline mt-2 mb-6">Experience the <br/><span class="italic text-primary">Nocturnal Hearth</span></h2>
+<p class="text-on-surface-variant max-w-xl leading-relaxed">Secure your place by the fire. We recommend booking at least 48 hours in advance for weekend dinner services.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Selection -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Date Picker -->
+<div>
+<div class="flex items-center justify-between mb-6">
+<h3 class="text-xl font-headline italic">Select Date</h3>
+<span class="text-xs text-on-surface-variant/60 font-label uppercase tracking-wider">Closed Tue &amp; Wed</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl shadow-inner">
+<div class="grid grid-cols-7 gap-2 text-center mb-4">
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Mon</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant/40">Tue</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant/40">Wed</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Thu</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Fri</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Sat</div>
+<div class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Sun</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-sm">
+<div class="aspect-square flex items-center justify-center rounded-lg text-on-surface-variant/30 cursor-not-allowed">28</div>
+<div class="aspect-square flex items-center justify-center rounded-lg text-on-surface-variant/30 cursor-not-allowed">29</div>
+<div class="aspect-square flex items-center justify-center rounded-lg text-on-surface-variant/30 cursor-not-allowed">30</div>
+<div class="aspect-square flex items-center justify-center rounded-lg text-on-surface-variant/30 cursor-not-allowed">31</div>
+<!-- Current Month Example -->
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">1</button>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">2</button>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">3</button>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">4</button>
+<!-- Tue/Wed Disabled -->
+<div class="aspect-square flex items-center justify-center rounded-lg bg-surface-container-lowest/50 text-on-surface-variant/20 cursor-not-allowed">5</div>
+<div class="aspect-square flex items-center justify-center rounded-lg bg-surface-container-lowest/50 text-on-surface-variant/20 cursor-not-allowed">6</div>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">7</button>
+<!-- Selected Friday -->
+<button class="aspect-square flex items-center justify-center rounded-lg bg-primary-container text-on-primary-container font-bold shadow-[0_0_15px_rgba(245,158,11,0.3)]">8</button>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">9</button>
+<button class="aspect-square flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-variant transition-colors">10</button>
+</div>
+</div>
+</div>
+<!-- Time Selection -->
+<div>
+<h3 class="text-xl font-headline italic mb-6">Select Time</h3>
+<div class="space-y-8">
+<!-- Lunch -->
+<div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-sm">light_mode</span>
+<h4 class="text-xs uppercase tracking-[0.15rem] font-bold">Lunch (12:00 - 17:00)</h4>
+</div>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">12:00</button>
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">13:30</button>
+<button class="py-3 px-2 rounded-lg bg-primary border border-primary text-on-primary font-bold text-xs">14:00</button>
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">15:30</button>
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">16:00</button>
+</div>
+</div>
+<!-- Dinner -->
+<div class="relative p-6 rounded-xl border border-primary/20 bg-gradient-to-br from-surface-container-high to-surface">
+<div class="absolute -top-3 left-6 px-3 bg-surface text-[10px] text-primary font-bold uppercase tracking-widest border border-primary/20">Exclusive Dinner</div>
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-sm">dark_mode</span>
+<h4 class="text-xs uppercase tracking-[0.15rem] font-bold">Dinner (20:00 - 00:00)</h4>
+</div>
+<p class="text-[11px] text-on-surface-variant mb-4 italic">Dinner service is strictly reserved for Fridays and Saturdays.</p>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-3">
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">20:00</button>
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">21:30</button>
+<button class="py-3 px-2 rounded-lg bg-surface-container-high border border-outline-variant/20 text-xs hover:border-primary transition-all">22:00</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Details & Confirmation -->
+<div class="lg:col-span-5">
+<div class="sticky top-28 bg-surface-container p-8 rounded-2xl shadow-2xl border border-white/5">
+<h3 class="text-xl font-headline italic mb-8">Reservation Details</h3>
+<form class="space-y-6">
+<!-- Guest Count -->
+<div>
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-2">Number of Guests</label>
+<div class="flex items-center justify-between p-1 bg-surface-container-lowest rounded-full border border-outline-variant/10">
+<button class="w-10 h-10 rounded-full flex items-center justify-center hover:bg-surface-variant transition-colors" type="button">
+<span class="material-symbols-outlined text-lg">remove</span>
+</button>
+<span class="font-headline text-xl">2</span>
+<button class="w-10 h-10 rounded-full flex items-center justify-center bg-primary text-on-primary hover:scale-105 transition-transform" type="button">
+<span class="material-symbols-outlined text-lg">add</span>
+</button>
+</div>
+</div>
+<!-- Contact Info -->
+<div class="space-y-4">
+<div>
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-2 ml-1">Full Name</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary/40 rounded-lg p-4 text-sm placeholder:text-stone-700" placeholder="Julian Garcia" type="text"/>
+</div>
+<div>
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-2 ml-1">Phone Number</label>
+<input class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary/40 rounded-lg p-4 text-sm placeholder:text-stone-700" placeholder="+34 000 000 000" type="tel"/>
+</div>
+<div>
+<label class="block text-[10px] uppercase tracking-widest text-on-surface-variant mb-2 ml-1">Special Requests</label>
+<textarea class="w-full bg-surface-container-lowest border-none focus:ring-1 focus:ring-primary/40 rounded-lg p-4 text-sm placeholder:text-stone-700 resize-none" placeholder="Allergies or preferences..." rows="2"></textarea>
+</div>
+</div>
+<!-- Summary -->
+<div class="pt-6 border-t border-white/5 space-y-2">
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant">Date:</span>
+<span>Friday, Nov 8</span>
+</div>
+<div class="flex justify-between text-xs">
+<span class="text-on-surface-variant">Time:</span>
+<span>14:00 (Lunch)</span>
+</div>
+</div>
+<!-- Confirm Button -->
+<button class="w-full py-4 bg-gradient-to-br from-amber-400 to-orange-600 text-black font-bold uppercase tracking-[0.2rem] text-sm rounded-lg shadow-[0_10px_30px_rgba(245,158,11,0.25)] hover:shadow-[0_15px_40px_rgba(245,158,11,0.4)] hover:scale-[1.02] transition-all duration-300 group" type="submit">
+                            Confirmar Reserva
+                            <span class="material-symbols-outlined align-middle ml-2 text-lg group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+<!-- Atmospheric Visual Context -->
+<section class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="h-64 rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 group">
+<img class="w-full h-full object-cover group-hover:scale-110 duration-1000" data-alt="close-up of flames in a wood-fired oven with embers glowing in a dark rustic kitchen setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJiTYlMSAMdlUomtDA78rq3SIy_NVGnVfb6mOe2K1WXst35QdN6CUx-hpYWRVMLGbx00dHqy_5XN32-GhEkVz6iz79kbrx0yiGyIPbU4D-XFJZtABxT0XkrvdMkyBtFC5VbUXxA-_njskP5hHLgOBfDomxXMBd3hrV8viXHFDVWTSNYrICoS0Vi2J1xN6P-K_DFUq_r3g1j7fLjW-Z4PH7N_rfNiyu-TAkSq53_al_kf1WzWBsyXv0aIPTzTIz1zLdh8Ma-F4KPDk"/>
+</div>
+<div class="h-64 rounded-xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700 group">
+<img class="w-full h-full object-cover group-hover:scale-110 duration-1000" data-alt="moody dimly lit restaurant interior with black tables and warm golden spot lighting highlighting a single glass of red wine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqOCuP4lRmMm7_NhumM9WAZrYi8W7RB0tE8qp9oAPXAh05KmMaCpUrQJCj1BEF-qKM-uvszVtJI-fS5hvYH7X64T52ZUO7To0RtT3eIk79-RSyPWDIZY1VgngOrvPMoKpdjVzkNMBFpelP3PclMUpHnW5iIvXexNsvdFYagY9aXX2CpX-SvKyZ78CyHmXc-_B-_WNDVH-Lin1xKdAWW3AVWoYaXJQVcrZxWP-3n1RQfnKmCf_fObhFaq9z5j3869B1D5enMyGmyp8"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 mt-20 bg-[#0E0E0E] border-t border-white/5">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+<div class="font-serif text-lg text-stone-200">Taberna Fuego Lento</div>
+<p class="font-['Inter'] text-sm text-stone-500">© 2024 Taberna Fuego Lento. Carrer l'Alpuixarra, 10, Elche. +34 966 16 67 46</p>
+<div class="flex gap-6">
+<a class="text-stone-500 hover:text-white transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-white transition-colors text-sm" href="#">Legal Notice</a>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-0 right-0 z-50 flex justify-around items-center md:hidden">
+<div class="bg-[#2A2A2A]/60 backdrop-blur-2xl shadow-[0_20px_50px_rgba(0,0,0,0.5)] w-[90%] max-w-md rounded-full px-2 py-3 flex justify-around items-center">
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 hover:bg-white/10 rounded-full transition-all">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-[0.1rem] mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 hover:bg-white/10 rounded-full transition-all">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-[0.1rem] mt-1">Menu</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-amber-400 to-orange-600 text-black rounded-full p-2 scale-110 duration-400">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">event_seat</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-[0.1rem] mt-1">Book</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 hover:bg-white/10 rounded-full transition-all">
+<span class="material-symbols-outlined">celebration</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-[0.1rem] mt-1">Events</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 p-2 hover:bg-white/10 rounded-full transition-all">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-['Inter'] text-[10px] uppercase tracking-[0.1rem] mt-1">Help</span>
+</div>
+</div>
+</nav>
+</body></html>

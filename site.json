@@ -1,0 +1,52 @@
+{
+  "name": "taberna-fuego-lento",
+  "title": "Taberna Fuego Lento",
+  "projectId": "9808210285550088283",
+  "sourceUrl": "https://stitch.withgoogle.com/projects/9808210285550088283",
+  "pages": [
+    {
+      "title": "Reservas - Taberna Fuego Lento",
+      "slug": "reservas-taberna-fuego-lento",
+      "filename": "reservas-taberna-fuego-lento.html",
+      "screenId": "7105ac72e5e9440584acbf224f1f6965",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "5632",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugBWJtUlP3fL8xeCm-0y6YFfdiKVpulTctAQlHflrgzB5G85w6qO4CX92n_7DCZUg3kfuv-r0M-iRHE2WqhlotQ3s4V4a2o60EGVa_X6w3oFbQWefrU_W0svzOHfJ4M4stCho2qYkFvgfFdUHkieGEc6OaC25dOGxam7NDS5h3NJfBXboBGho-isCYLdwVclsTXx6R3BqvOiP1QVk9ldLwglFbu9g7_-P4utUbU3vYMY_sIRDbZEASFK3k",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzk0MTExZDBkODYwOTQ2MWZhZWU0NGU0YTE5MDI4ZDE4EgsSBxD9xfv21xAYAZIBIwoKcHJvamVjdF9pZBIVQhM5ODA4MjEwMjg1NTUwMDg4Mjgz&filename=&opi=89354086"
+    },
+    {
+      "title": "Inicio - Taberna Fuego Lento",
+      "slug": "inicio-taberna-fuego-lento",
+      "filename": "inicio-taberna-fuego-lento.html",
+      "screenId": "24512ba9065f4548a65e1eda9ccd816e",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "8010",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujzi6Jnts2SSBS9ySTQINLnyA_jYj5s3tauFtRDksaGxJITjVZ_hO1rKw2QE35kWJnkAURe4IUc6-HkD0ocO9Qq5d9IKs1a7nvpS0v68iWQnnPEuyudv7R6Qodo5Sw13wNcgFFeJAS5VVwkdM804ci-kcmirE_ANLSjh5DVOsyB4Rdb1RWI58pgiCSFxdPF3RbnbGCNV3WhEQexbgPeVf3PAvIPgzghQrOtlkjIin955Dm0XhoAQZlXj34",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzhhN2I0MDA2OTE5NzQwODZhYTYwNmI0MmNiYzE2ZTcxEgsSBxD9xfv21xAYAZIBIwoKcHJvamVjdF9pZBIVQhM5ODA4MjEwMjg1NTUwMDg4Mjgz&filename=&opi=89354086"
+    },
+    {
+      "title": "Eventos y Contacto",
+      "slug": "eventos-y-contacto",
+      "filename": "eventos-y-contacto.html",
+      "screenId": "e4604c065c184deb9506789595f084b8",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "5268",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiyNJFEWqVC4kg9MQtMw_5N9BspJZ_sXeSZL9wr8h9I2V5oBvzx0sL_m99si_nElUHHzbM4Ss5FmCak1MpVQfMgq9szlXbMDWDT5OkGhVfdBAhm7J3deukEsar2nRtq8GlVMM9cuX1etKTdDxJKfekDngap5b0OPgoi-22wuM8Dj4fGxEpvSEsqkTc0VjYxOI_f9vufsS03SaFQnrPnZEpD5ojpgSlZY2xViKdzqM5rzUHANc1nH_WiUzQ",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzZhM2Q4YmRmM2I2MTQ5ZmQ5OTYwNGExOGFmMzRmMzg5EgsSBxD9xfv21xAYAZIBIwoKcHJvamVjdF9pZBIVQhM5ODA4MjEwMjg1NTUwMDg4Mjgz&filename=&opi=89354086"
+    },
+    {
+      "title": "Men\u00fa - Taberna Fuego Lento",
+      "slug": "men-taberna-fuego-lento",
+      "filename": "men-taberna-fuego-lento.html",
+      "screenId": "1e3b9a02038942f18f0301a8fbe7a7c2",
+      "deviceType": "MOBILE",
+      "width": "780",
+      "height": "8046",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhBy8Q-nBw9TnYM5Sj6D8BQJ1hQCNa10o6dakqBeb-6n73Gn3-DrELp1fUwYzPW51UbBz-aa9UsIB1wF7ZP3nrRlnhJtuQZ6BGYVVg_dC3vVQxwQkgYRtDSFVUBlAgTo9UcOKaHDWJ6vJ1l2pz7CS8syzOD_hatWFoMsoPOac5faUI_JzjuiEsftDsb2kZBUjQt3HNreP-9EBHCSK5LShfMFJbPja6cw2L5qBTP-dAfegT5ec52HbX62TE",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2VkNzQ4OTE5NmU4ZDQyZjY5OGFiODFlNWQ1OGI5ZmQ3EgsSBxD9xfv21xAYAZIBIwoKcHJvamVjdF9pZBIVQhM5ODA4MjEwMjg1NTUwMDg4Mjgz&filename=&opi=89354086"
+    }
+  ]
+}
